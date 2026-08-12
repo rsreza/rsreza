@@ -1,6 +1,6 @@
 ### 👋 Hi there, I'm Reza Khandan
 
-🔭 **I'm passionate about:** AI/ML, Explainable AI, and High-Performance Computing in Mteorology and Climatology 
+🔭 **I'm passionate about:** AI/ML, Explainable AI, and High-Performance Computing in Meteorology and Climatology 
 🌱 **Currently exploring:** Explainable AI for Climate Science  
 📫 **Reach me:** [rs.reza_khandan@ut.ac.ir](mailto:rs.reza_khandan@ut.ac.ir)
 
